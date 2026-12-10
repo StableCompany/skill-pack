@@ -12,6 +12,13 @@ Claude skills for the person who runs the week: weekly meeting prep, one-on-ones
 
 Not sure what to use next? Say **"What can this pack do?"** It needs a paid Claude plan (Pro, Max, Team or Enterprise).
 
+## Also in this store
+
+- **COO Skill Pack:** the same skills in plain operating words, for a COO or head of operations. Switches to EOS words if your company runs EOS.
+- **AI Setup Kit:** say "Get me set up." and Claude walks you through connecting your tools, your voice, and what to build first.
+
+Add them the same way: open **Discover** after adding the marketplace.
+
 ## Using ChatGPT or Microsoft Copilot, or want the printables?
 
 Download the full pack: [integrator-skill-pack.zip](https://github.com/StableCompany/skill-pack/releases/latest/download/integrator-skill-pack.zip). It has the Start Here guide with pictures, the printable worksheets, the folders for ChatGPT, Codex and Microsoft Copilot, and the plugin as a file you can upload. Claude users don't need it: the skills make the printables for you.

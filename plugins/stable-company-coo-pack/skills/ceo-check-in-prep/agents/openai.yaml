@@ -1,0 +1,8 @@
+# How this skill shows up in ChatGPT and Codex. Claude ignores this file. Written by pack/build.py from pack/shared/jobs.yaml.
+interface:
+  display_name: "CEO check-in"
+  short_description: "Preps your CEO check-in."
+  default_prompt: "Prep my CEO check-in."
+  brand_color: "#4587c2"
+policy:
+  allow_implicit_invocation: true

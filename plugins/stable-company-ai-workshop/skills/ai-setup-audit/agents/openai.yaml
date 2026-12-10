@@ -1,0 +1,8 @@
+# How this skill shows up in ChatGPT and Codex. Claude ignores this file.
+interface:
+  display_name: "AI setup audit"
+  short_description: "Checks what your AI can see and gets your tools connected."
+  default_prompt: "Audit my setup."
+  brand_color: "#4587c2"
+policy:
+  allow_implicit_invocation: true
