@@ -22,7 +22,7 @@
       "name": "stable-company-ai-workshop",
       "source": "./plugins/stable-company-ai-workshop",
       "description": "One skill from The Stable Company's AI workshop. Say \"Get me set up.\" It connects your tools, learns your voice with the COO Skill Pack, suggests what to build from your own work, and can write you a full AI plan. Read only; drafts only.",
-      "version": "0.1.3"
+      "version": "0.1.4"
     }
   ]
 }
