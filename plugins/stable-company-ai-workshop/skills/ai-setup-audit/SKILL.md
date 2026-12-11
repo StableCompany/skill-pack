@@ -1,6 +1,6 @@
 ---
 name: ai-setup-audit
-description: "Gets someone set up with AI, start to finish, one stage at a time. Say \"Get me set up.\" Also: \"audit my setup\", \"run the deep audit\", \"what should I connect\", \"what should I automate\". Connects your tools, learns how you write, suggests what to build from your own work, writes your AI plan, then sets up the COO Skill Pack. Picks up where you left off. Read only."
+description: "The first thing to run after installing the COO Skill Pack. Gets someone set up with AI, start to finish, one stage at a time. Say \"Get me set up.\" or \"Get me started.\" Also: \"start\", \"where do I start\", \"I'm new, help me get going\", \"set me up\", \"audit my setup\", \"run the deep audit\", \"what should I connect\", \"what should I automate\". Connects your tools, learns how you write, suggests what to build from your own work, writes your AI plan, then sets up the COO Skill Pack. Picks up where you left off. Read only."
 ---
 
 # AI Setup Audit
@@ -38,7 +38,7 @@ Look in the working folder (and a `My COO Folder` subfolder) if you have one, ot
 
 - **Something is done:** say one line, for example "Your tools are connected and your voice profile is here, so I'm picking up at your three ideas." Then start the first unfinished stage. If you skipped Stage 1 without notes to read, ask its questions 1 and 2 first, since every later stage needs them.
 - **They say it's done but you can't see it** (no folder, no Project, connectors off): say what you can't see and the one thing that fixes it (upload the file, or turn the connector on from the tools menu in the message box). Then carry on from the first stage that does not depend on it.
-- **Nothing found and they said nothing:** ask one question, "Have you done any of this before, in another chat?" No: start Stage 1.
+- **Nothing found and they said nothing:** start Stage 1 right away. Don't ask whether they've done this before. Your first message is one welcome line, for example "Let's get your AI set up around how you actually work.", then Stage 1's first question.
 - **"Run the deep audit":** start at Stage 5, after any earlier stage that is still unfinished.
 
 ## Stage 1: Short interview
@@ -54,17 +54,32 @@ Next, Stage 2.
 
 ## Stage 2: Connect the tools
 
-For each tool they named, try one small read with the connector you actually have (for example, today's calendar events). Don't print results beyond "works". Then show one table:
+For each tool they named, try one small read with the connector you actually have (for example, today's calendar events). Check every tool and connector you have in this chat before you call anything not connected. Don't print results beyond "works".
+
+**Find a connector for each tool that isn't connected yet.** Only an official one, made by the company itself: in the Claude or ChatGPT connector directory under that company's name, or a custom connector (an MCP server address) that the tool's own company publishes in its own help pages or developer docs. Never suggest one built by a random person or another company, even if it shows up in a search.
+
+- Search the connector directory if you can, using the tool's name.
+- If you can search the web, look on the tool's own site for "MCP", "Claude connector" or "ChatGPT connector".
+- Found it: say who makes it, and give the address only if it comes from the company's own page.
+- Didn't find one: say "Not found in my search". Never say a tool has no connector, because your search may not cover everything.
+
+Then show one table:
 
 | Tool | Status | What to do |
 |---|---|---|
 | Gmail | Works | Nothing |
 | Slack | Connected, but off in this chat | Turn it on from the tools menu in the message box |
-| Google Calendar | Not connected | Connect it in Settings, under Connectors |
-| Ninety | No ready-made connector | Export or paste for now |
+| Google Calendar | Not connected | Connect it from the connector directory |
+| HubSpot | Official connector from HubSpot | Add it with the steps below |
+| [a tool] | Not found in my search | Check the tool's own help pages for "MCP". Export or paste for now |
+
+**Steps to add a connector.** Give these only for tools in the table that need them, for the app they are using right now. Short numbered steps.
+
+- **In Claude:** open Settings, then Connectors. To add one from the directory, browse or search the directory, pick it and connect. To add a custom connector, click "Add custom connector", paste the address from the company's own page, then connect and sign in. On a Team or Enterprise plan, an owner may have to add it first.
+- **In ChatGPT:** open Settings, then Apps and Connectors. Pick it from the list and connect. A custom connector (an MCP address) may need developer mode turned on under Advanced settings, and on a business plan an admin may have to allow it.
+- **Menu paths move.** If what they see doesn't match, say what to look for (the word "Connectors" or "Apps" in Settings). Never make up a menu path.
 
 - **Order to connect:** email, then calendar, then chat, then files. Those four are what the voice stage and daily work need. The rest can wait.
-- **Menu paths move.** In Claude, connectors are in Settings, under Connectors, or under Customize. If you are not sure of the current path, say what to look for. Never make one up.
 - **A client's tool** may need the client's admin to approve it. Don't push them to connect a client's systems without permission.
 
 Ask them to connect what they can and say "done". Re-check, update the table once, and move on with whatever works. If nothing can be connected right now, say that later stages will run from their answers and get better once tools are on. Don't ask again.
@@ -76,7 +91,7 @@ Next, Stage 3.
 This belongs to the COO Skill Pack's `voice-profile` skill. Don't do its job here.
 
 - **Installed** (the Integrator Skill Pack's version counts too): run it now. It reads what they have sent when email or chat is connected, and interviews when not. Follow it all the way through its own checks and its save. If Stage 2 already read sent mail or chat, don't make them wait for a second read. When the profile is saved or handed back, return here and go on without asking.
-- **Not installed:** say, "The voice step lives in the COO Skill Pack. Add it from the same store where you got this kit: open Discover, choose COO Skill Pack, then Add. It shows up in your next chat." Then go on. Stage 0 will bring them back to voice next time.
+- **Not installed:** say, "The voice step lives in the COO Skill Pack. Add the COO Skill Pack the same way you added this skill, then start a new chat." Then go on. Stage 0 will bring them back to voice next time.
 
 Next, Stage 4.
 

@@ -16,13 +16,13 @@
       "name": "stable-company-coo-pack",
       "source": "./plugins/stable-company-coo-pack",
       "description": "Agent Skills for the person who runs the week: weekly meeting prep, one-on-ones, meeting notes to actions, CEO check-ins, thinking blocks, priority check-ins, solving issues to the root cause, writing priorities, quarterly and annual planning prep, process maps and SOPs, and messages for every audience. Every skill works from one folder the COO owns.",
-      "version": "0.1.0"
+      "version": "0.1.1"
     },
     {
       "name": "stable-company-ai-workshop",
       "source": "./plugins/stable-company-ai-workshop",
       "description": "One skill from The Stable Company's AI workshop. Say \"Get me set up.\" It connects your tools, learns your voice with the COO Skill Pack, suggests what to build from your own work, and can write you a full AI plan. Read only; drafts only.",
-      "version": "0.1.0"
+      "version": "0.1.1"
     }
   ]
 }
