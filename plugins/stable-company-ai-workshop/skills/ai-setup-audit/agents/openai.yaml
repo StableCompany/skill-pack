@@ -2,7 +2,7 @@
 interface:
   display_name: "AI setup audit"
   short_description: "Checks what your AI can see and gets your tools connected."
-  default_prompt: "Audit my setup."
+  default_prompt: "Get me set up."
   brand_color: "#4587c2"
 policy:
   allow_implicit_invocation: true

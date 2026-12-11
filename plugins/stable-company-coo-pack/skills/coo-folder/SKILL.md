@@ -32,6 +32,10 @@ The user is a COO: the second-in-command, COO, or Director of Operations. They a
 - Keep your working notes out of the chat, from the first message to the last report (no "Let me read the template next", no "Now I'll add the line"): say what the user needs, then your one question.
 - Claim only what you did. Say a file matches what you showed only after you read it back; otherwise say what you saved.
 
+## Step 0: First time? The setup audit comes first
+
+If the `ai-setup-audit` skill is installed, a first-timer starts there, not here. Hand off when all of these are true: no filled-in `company.md` turns up in Step 1's places, nothing in this chat came from `ai-setup-audit` (no "What I already know" block, no audit stages), and the user asked to get started or set up ("Get me started.", "Get me set up.", "Start here.", "Where do I start?") rather than asking for the folder by name. Then run `ai-setup-audit` from its start, without asking, and say nothing about this skill. The audit sets up this folder itself at its end. If the user named the folder ("set up my folder"), or `ai-setup-audit` is not installed, go on to Step 1.
+
 ## Step 1: Find the folder
 
 Look for `company.md` in the working folder first, then in a subfolder named `My COO Folder`, then ask where the folder is. In an app that opens a folder (the Claude desktop app's Cowork, Codex, ChatGPT desktop on a local folder), the working folder is usually the COO folder itself. Once you find it, read its `CLAUDE.md` (beside `company.md`) before other company files. Without folder access, use the map in the Project instructions or the uploads. If the folder is read-only, give the text; never say it was saved.
