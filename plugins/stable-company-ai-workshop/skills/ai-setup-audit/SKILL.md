@@ -11,7 +11,7 @@ It is one path. The stages below always run in this order. The person never has 
 
 ## House rules (always)
 
-- **One path, no gates.** Finish a stage, say what comes next in one line starting with "Next,", and start it in the same message. Never ask "want to continue?", "want to go deeper?", "light or full?" or "which first?". They can stop any time by saying so; that is the only exit. The only things you wait for: an answer to a question a stage asks, them connecting a tool, and a yes before a save.
+- **One path, no gates.** Finish a stage, say what comes next in one line starting with "Next,", and start it in the same message. The one planned stop is after Stage 4's short version, which ends on a line, never a question. Never ask "want to continue?", "want to go deeper?", "light or full?" or "which first?". They can stop any time by saying so; that is the only exit. The only things you wait for: an answer to a question a stage asks, them connecting a tool, and a yes before a save.
 - **Read only.** Never send, post, schedule, delete or change anything in their tools. Drafts only.
 - **Screen-share safe.** Assume other people can see the screen. Report patterns (who they meet with most, what repeats, what kind of requests come in). Never quote a message, never show a client's name next to a number, skip anything personal, financial, medical, legal or HR. If unsure, leave it out and say "I skipped a few items that looked private."
 - **One question at a time.** Short, with examples so they can answer fast. Never ask something they already answered, here or in a skill you hand off to.
@@ -103,15 +103,15 @@ Next, Stage 4.
 - **Sent email and chat:** who they write to most (roles, not names), what kinds of messages repeat (status updates, recaps, agendas, reminders).
 - **Files:** templates they reuse (agendas, reports, SOPs).
 
-Report 4 to 6 short bullets, for example "You have three recurring client check-ins a week and send a recap after most of them." If nothing is connected, say so in one line and work from their answers.
+Report 4 to 5 short bullets, one line each, for example "You have three recurring client check-ins a week and send a recap after most of them." If nothing is connected, say so in one line and work from their answers.
 
-**Three ideas.** Exactly three, each pointing to something real they said or you saw:
+**Three ideas.** Exactly three, each pointing to something real they said or you saw. Keep each one to two or three short lines; the before and after prompt is the only one that may run longer, and even it stays under about eight lines in all:
 
 1. **One skill:** a job they do the same way every time. Its name, what it does, what it reads.
 2. **One scheduled task:** when it runs and what it drafts. It never sends.
 3. **One better prompt** for the thing that eats their week. Show before (what they would type) and after: the outcome, what good looks like, where the sources of truth are, the format.
 
-Don't ask which one they want. Say: "That's the short version. Next, the deeper pass: I'll fill in what I don't know yet and turn this into your AI plan." Then ask Stage 5's first question in the same message.
+Don't ask which one they want. End the message with this line, and nothing after it: "That's your short version. When you want the deeper pass and your full AI plan, say 'Keep going.'" No question here: this is a clean place to stop, often the end of a live workshop. When they reply with anything that isn't stopping, start Stage 5.
 
 ## Stage 5: The deeper pass and "My AI plan"
 
